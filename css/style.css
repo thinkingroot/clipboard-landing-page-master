@@ -1,0 +1,516 @@
+html {
+    font-size: 62.5%;
+    --green-500: hsl(171, 66%, 44%);
+    --blue-100: hsl(233, 100%, 69%);
+    --grey-500: hsl(201, 11%, 66%);
+    --grey-700: hsl(210, 10%, 33%);
+    --white: hsl(0, 0%, 100%);
+    --primary-font: "Bai Jamjuree", sans-serif;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a {
+    color: none;
+    text-decoration: none;
+}
+img {
+    width: 100%;
+}
+.pageContainer {
+    max-width: 100%;
+    font-family: var(--primary-font);
+    background-color: var(--white);
+}
+.pageHeader {
+    background: url(../images/bg-header-mobile.png);
+    background-position: top;
+    background-size: 100% 70%;
+    background-repeat: no-repeat;
+}
+.logo {
+    padding: auto;
+    display: flex;
+    justify-content: center;
+}
+.logo img {
+    max-width: 12.5rem;
+    margin: 12.3rem 0 7rem 0;
+}
+.pageTitle {
+    font-size: 2.6rem;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: var(--grey-700);
+}
+.titleIntroduction {
+    font-size: 1.4rem;
+    line-height: 1.8;
+    margin-block-start: 2rem;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: var(--grey-500);
+}
+.headerDownloadButtons {
+    margin-block: 5.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    align-items: center;
+}
+.iosDownloadButton, .macDownloadButton {
+    width: 31.1rem;
+    height: 5.6rem;
+    font-size: 1.6rem;
+    color: var(--white);
+    text-align: center;
+    border-radius: 2.4rem;
+    border: none;
+}
+.iosDownloadButton:hover, .macDownloadButton:hover {
+    cursor: pointer;
+}
+.iosDownloadButton {
+    background-color: var(--green-500);
+    box-shadow: 0 10px 30px -1px var(--green-500);
+}
+.iosDownloadButton a, .macDownloadButton a {
+    color: var(--white);
+}
+.macDownloadButton {
+    background-color: var(--blue-100);
+    box-shadow: 0 10px 30px -1px var(--blue-100);
+}
+
+
+/** main content starts here **/
+main {
+    margin-block-start: 11.6rem;
+}
+.contentHeader h2 {
+    font-size: 2.5rem;
+    padding-inline: 7.1rem;
+    text-align: center;
+    color: var(--grey-700);
+}
+.contentHeader p {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    padding-inline: 4.1rem;
+    margin-block-start: 2.3rem;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: var(--grey-500);
+}
+.contentHeaderLineBreak {
+    display: none;
+}
+.computerImage {
+    margin: 6.9rem 0 6.3rem;
+    display: flex;
+    justify-content: center;
+}
+.computerImage img {
+    width: clamp(31.2rem, 16.4816rem + 39.249vw, 73rem);
+}
+.searchBlog, .syncBlog, .historyBlog, .clipboardBlog, .workflowBlog, .tabletImage {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.searchBlog {
+    padding-inline: 4.1rem;
+}
+.searchBlog h3, .syncBlog h3, .historyBlog h3 {
+    font-size: 2.1rem;
+    color: var(--grey-700);
+}
+.searchBlog p, .syncBlog p, .historyBlog p {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    margin-block-start: 1.5rem;
+    color: var(--grey-500);
+}
+.searchBlogLineBreak, .syncBlogLineBreak, .historyBlogLineBreak {
+    display: none;
+}
+.syncBlog {
+    padding-inline: 5.6rem;
+    margin-block-start: 6.2rem;
+}
+.historyBlog {
+    margin-block-start: 6.8rem;
+}
+.clipboardBlog {
+    margin-block-start: 19.5rem;
+}
+.clipboardBlogLineBreak {
+    display: none;
+}
+.clipboardBlog h3, .workflowBlog h3 {
+    font-size: 2.3rem;
+    font-weight: 700;
+    padding-inline: 7.6rem;
+    color: var(--grey-700);
+}
+.clipboardBlog p, .workflowBlog p {
+    margin-block-start: 2rem;
+    font-size: 1.4rem;
+    line-height: 1.8;
+    padding-inline: 5.4rem;
+    color: var(--grey-500);
+}
+.tabletImage {
+    margin-block: 6.8rem 13.7rem;
+    display: flex;
+    align-items: center;
+}
+.tabletImage img {
+    width: clamp(30.8rem, 13.1239rem + 47.136vw, 81rem);
+}
+
+/**services section starts here**/
+.toolsPane {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.blacklistTool {
+    margin-block-start: 9.2rem;
+}
+.blacklistToolLineBreak {
+    display: none;
+}
+.blacklistTool img {
+    width: 4.3rem;
+    height: 4rem;
+    margin-block-end: 4.7rem;
+}
+.blacklistTool h3, .snippetTool h3, .previewTool h3 {
+    font-size: 2rem;
+    color: var(--grey-700);
+}
+.blacklistTool p, .snippetTool p, .previewTool p {
+    font-size: 1.5rem;
+    line-height: 1.8;
+    color: var(--grey-500);
+}
+.blacklistTool p {
+    padding-inline: 3.5rem;
+    margin-block-start: 2.9rem;
+}
+.snippetTool, .previewTool {
+    margin-block-start: 6.3rem;
+}
+.snippetToolLineBreak {
+    display: none;
+}
+.previewToolLineBreak {
+    display: none;
+}
+.snippetTool img {
+    width: 3.5rem;
+    height: 3.2rem;
+    margin-block-end: 5rem;
+}
+.snippetTool p {
+    padding-inline: 3.3rem;
+    margin-block-start: 2.7rem;
+    color: var(--grey-500);
+}
+.previewTool img {
+    width: 4.9rem;
+    height: 3.2rem;
+    margin-block-end: 5.2rem;
+}
+.previewTool p {
+    padding-inline: 5.1rem;
+    margin-block-start: 2.4rem;
+    color: var(--grey-500);
+}
+
+/**sponsors emblem starts here**/
+.sponsorsEmblem {
+    margin-block-start: 13.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6.7rem;
+    align-items: center;
+}
+.google {
+    width: clamp(14rem, 13.1997rem + 2.347vw, 16.5rem);
+}
+.ibm {
+    width: clamp(11.5rem, 10.6549rem + 2.2535vw, 13.9rem);
+}
+.microsoft {
+    width: clamp(13.5rem, 13.1997rem + 2.347vw, 16rem);
+}
+.hp {
+    width: clamp(11.3rem, 10.5254rem + 2.0657vw, 13.5rem);
+}
+.vg {
+    width: clamp(10.5rem, 9.7958rem + 1.8779vw, 12.5rem);
+}
+.appstoreBlog {
+    margin-block-start: 17.7rem;
+}
+.appstoreBlogLineBreak {
+    display: none;
+}
+.appstoreBlog h3 {
+    font-size: 2.3rem;
+    padding-inline: 5.2rem;
+    text-align: center;
+    color: var(--grey-700);
+}
+.appstoreBlog p {
+    font-size: 1.6rem;
+    line-height: 1.8;
+    padding-inline: 3.4rem;
+    margin-block-start: 3.8rem;
+    text-align: center;
+    color: var(--grey-500);
+}
+.appstoreBlogButtons {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    align-items: center;
+    text-align: center;
+    margin-block: 5rem 17rem;
+}
+
+/**footer starts here**/
+.pageFooter {
+    padding-block-start: 5.2rem;
+    background-color: hsl(0, 0%, 96%);
+    display: flex;
+    flex-direction: column;
+}
+.footerLogo {
+    display: flex;
+    justify-content: center;
+}
+.footerLogo img {
+    width: 5.5rem;
+    height: 5.6rem;
+    padding-inline: auto;
+    margin-block-end: 4.8rem;
+}
+.supportInformation {
+    font-size: 1.5rem;
+    padding-inline: 12.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    text-align: center;
+}
+.supportInformation p a {
+    font-weight: 500;
+    color: var(--grey-700);
+}
+.supportInformation p a:hover {
+    color: var(--green-500);
+}
+.socialMediaInformation {
+    padding-inline: 11.1rem;
+    margin-block: 5.5rem;
+    display: flex;
+    gap: 4rem;
+    justify-content: center;
+}
+.facebookLogo a:hover img {
+    content: url(../hoverImages/icon-facebook.svg);
+}
+.instagramLogo a:hover img {
+    content: url(../hoverImages/icon-instagram.svg);
+}
+.twitterLogo a:hover img {
+    content: url(../hoverImages/icon-twitter.svg);
+}
+
+/**attribution begins here**/
+.attribution {
+    font-size: 0.6875rem;
+    text-align: center;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+@media (min-width: 820px) {
+.pageTitle {
+    font-size: 3.2rem;
+}
+.mobileLineBreak {
+    display: none;
+}
+.headerDownloadButtons {
+    flex-direction: row;
+    justify-content: center;
+}
+.iosDownloadButton, .macDownloadButton {
+    width: 22.7rem;
+    font-size: 1.4rem;
+    padding-inline: 3.7rem;
+}
+.contentHeader h2 {
+    font-size: 2.8rem;
+}
+.contentHeader p {
+    font-size: 1.4rem;
+}
+.contentHeaderLineBreak {
+    display: block;
+}
+.clipboardBlog {
+    margin-block-start: 19.5rem;
+}
+.clipboardBlog h3, .workflowBlog h3 {
+    font-size: 2.8rem;
+}
+.clipboardBlog p, .workflowBlog p {
+    font-size: 1.5rem;
+}
+.clipboardBlogLineBreak {
+    display: block;
+}
+.toolsPane {
+    flex-direction: row;
+    gap: clamp(1rem, -2.3065rem + 4.0323vw, 3.5rem);
+    margin-block-start: 7.5rem;
+    justify-content: center;
+}
+.blacklistTool {
+    margin-block-start: 0;
+    margin-inline: auto .9rem;
+}
+.blacklistToolLineBreak, .snippetToolLineBreak, .previewToolLineBreak {
+    display: block;
+}
+.blacklistTool h3, .snippetTool h3, .previewTool h3 {
+    font-size: 2.5rem;
+}
+.blacklistTool p, .snippetTool p, .previewTool p {
+    font-size: 1.5rem;
+}
+.blacklistTool p {
+    padding-inline: 0;
+}
+.snippetTool {
+    margin-block-start: 0;
+    margin-inline: 4.4rem 3.5rem; 
+}
+ .previewTool {
+    margin-block-start: 0;
+    margin-inline: 0 auto;
+}
+.snippetTool img {
+    width: 3.5rem;
+    height: 3.2rem;
+    padding-inline: auto;
+}
+.snippetTool p {
+    padding-inline: 0;
+}
+.previewTool img {
+    width: 4.9rem;
+    height: 3.2rem;
+    padding-inline: auto;
+}
+.previewTool p {
+    padding-inline: 0;
+    margin-block-start: 2.4rem;
+}
+.sponsorsEmblem {
+    padding-inline: 0;
+    flex-direction: row;
+    gap: clamp(1rem, -10.2419rem + 13.7097vw, 9.5rem);
+    justify-content: center;
+}
+.appstoreBlogLineBreak {
+    display: block;
+}
+.appstoreBlog p {
+    font-size: 1.2rem;
+}
+.appstoreBlogButtons {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2.4rem;
+}
+/**footer**/
+.pageFooter {
+    padding-block-start: 4.2rem;
+}
+.footerLogo {
+    margin: 0 auto;
+}
+.footerInformation {
+    display: flex;
+}
+.supportInformation {
+    font-size: 1.2rem;
+    margin-inline: auto;
+    padding-inline: 0;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-rows: repeat(2, auto);
+    row-gap: 2.7rem;
+    column-gap: auto;
+    text-align: left;
+}
+.socialMediaInformation {
+    padding-inline: 0;
+    margin: 0 auto;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+}
+
+@media (min-width: 1360px) {
+    .hero {
+    margin-block-start: 8.4rem;
+    display: flex;
+    gap: 11rem;
+    justify-content: left;
+}
+.computerImage {
+    margin-block: 0;
+    margin-inline-start: -3rem;
+}
+.heroBlog {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.searchBlog, .syncBlog, .historyBlog {
+    padding-inline: 0;
+    text-align: left;
+    margin-block-start: 0;
+}
+.searchBlogLineBreak, .syncBlogLineBreak, .historyBlogLineBreak {
+    display: block;
+}
+.searchBlog h3, .syncBlog h3, .historyBlog h3 {
+    font-size: 2.5rem;
+    line-height: 0;
+}
+.searchBlog h3 {
+    margin-block: 7.3rem 2rem;
+}
+.syncBlog h3, .historyBlog h3 {
+    margin-block: 6.5rem 1.6rem;
+}
+.searchBlog p, .syncBlog p, .historyBlog p {
+    font-size: 1.8rem;
+    line-height: 1.5;
+}
+    
+}
