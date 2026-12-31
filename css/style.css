@@ -514,7 +514,7 @@ main {
 }
 }
 @media (min-width: 1440px) {
-   .pagecontainer {
+   .pageContainer {
         max-width: 1440px;
         margin-inline: auto;
     }
