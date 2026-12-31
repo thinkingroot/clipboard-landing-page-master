@@ -512,5 +512,10 @@ main {
     font-size: 1.8rem;
     line-height: 1.5;
 }
-    
+}
+@media (min-width: 1440px) {
+   .pagecontainer {
+        max-width: 1440px;
+        margin-inline: auto;
+    }
 }
